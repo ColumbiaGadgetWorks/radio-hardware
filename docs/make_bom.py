@@ -78,7 +78,7 @@ def main():
                      pr[2], pr[3], who, fp.split(':')[1], pr[4], status])
     rows.sort(key=lambda r: ({'JLC': 0, 'Hand': 1, 'Not placed': 2}.get(r[8], 3), r[0]))
     for e in EXTRA:
-        rows.append([e[0], e[1], e[2], e[3], '—', e[5], e[6], e[7], e[4], '', e[8], e[9]])
+        rows.append([e[0], e[1], e[2], e[3], '-', e[5], e[6], e[7], e[4], '', e[8], e[9]])
     path = os.path.join(HERE, 'bom-plan.csv')
     with open(path, 'w', newline='') as f:
         w = csv.writer(f)

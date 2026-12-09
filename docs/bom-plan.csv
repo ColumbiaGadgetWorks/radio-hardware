@@ -39,10 +39,10 @@ Y1,32.768kHz,Q13FC13500004,C32346,Basic,1,0.1,0.1,JLC,Crystal_SMD_3215-2Pin_3.2x
 RV1,B50K + SW,RV097NS B50K,,Hand,1,1.15,1.15,Hand,Potentiometer_RV097NS_Switch_Vertical_PROVISIONAL,eBay 20 pc kit $23 shipped,footprint PROVISIONAL: measure
 R10,0R (DNP),0603WAF0000T5E,C21189,Not placed,0,0.001,0.001,Not placed,R_0603_1608Metric,est,ok
 RV2,100k CAL (DNP),3296W-1-104,,Not placed,0,0,0,Not placed,PinHeader_1x03_P2.54mm_Vertical,,calibration only
-LS1,"Speaker INGHAi GSPK4935PN-8R2W-L270, Ø49x35, 8R 2W, 270 mm lead + 2.0 mm 2-pin plug",GSPK4935PN-8R2W-L270,C530575,—,1,0.7877,0.7877,Plug-in,,LCSC quote,confirm plug mates with JST PH
-BT1,"LiPo 1S protected, 500 mAh, PH2.0 lead",eBay 100 pc lot,,—,1,2.83,2.83,Plug-in,,eBay quote $283/100,need dims + polarity
-ANT,75 cm 26 AWG wire on XH 2.54 2-pin plug (1 wire used),custom lead,,—,1,0.3,0.2,Kit,,est,
-WHIP,"Telescopic whip, M3 male, 7-section ~75 cm (optional)",generic,,—,0,2.0,1.2,Kit (optional),,est,optional
-TIES,Zip ties 2.5 x 200 mm,generic,,—,2,0.02,0.01,Assembly,,est,
-PAD,Kapton / 1 mm foam between speaker back and battery,generic,,—,1,0.03,0.02,Assembly,,est,
-JAR,Wide-mouth 8 oz jar + band,Ball/Kerr,,—,1,0.9,0.9,Buy locally,,local quote,measure
+LS1,"Speaker INGHAi GSPK4935PN-8R2W-L270, Ø49x35, 8R 2W, 270 mm lead + 2.0 mm 2-pin plug",GSPK4935PN-8R2W-L270,C530575,-,1,0.7877,0.7877,Plug-in,,LCSC quote,confirm plug mates with JST PH
+BT1,"LiPo 1S protected, 500 mAh, PH2.0 lead",eBay 100 pc lot,,-,1,2.83,2.83,Plug-in,,eBay quote $283/100,need dims + polarity
+ANT,75 cm 26 AWG wire on XH 2.54 2-pin plug (1 wire used),custom lead,,-,1,0.3,0.2,Kit,,est,
+WHIP,"Telescopic whip, M3 male, 7-section ~75 cm (optional)",generic,,-,0,2.0,1.2,Kit (optional),,est,optional
+TIES,Zip ties 2.5 x 200 mm,generic,,-,2,0.02,0.01,Assembly,,est,
+PAD,Kapton / 1 mm foam between speaker back and battery,generic,,-,1,0.03,0.02,Assembly,,est,
+JAR,Wide-mouth 8 oz jar + band,Ball/Kerr,,-,1,0.9,0.9,Buy locally,,local quote,measure
