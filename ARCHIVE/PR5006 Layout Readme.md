@@ -2,7 +2,7 @@
 This document by Zach Dunham, 2014.02.08
 Additional input by Spencer Wright
 
-———————
+---
 
 ##Overview 
 
