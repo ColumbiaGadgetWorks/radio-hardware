@@ -23,7 +23,7 @@ def bom_table():
     sys.path.insert(0, os.path.join(HERE, '..', 'kicad', 'scripts'))
     import circuit
     val = {p['ref']: p['value'] for p in circuit.P}
-    rows = list(csv.DictReader(open(os.path.join(HERE, 'bom-check.csv'))))
+    rows = list(csv.DictReader(open(os.path.join(HERE, 'bom-check.csv'), encoding='utf-8')))
     qcols = [k for k in rows[0] if k.startswith('cost_per_board_at_')]
     head = ''.join(f'<th class="num">$/board @{k.rsplit("_", 1)[1]}</th>' for k in qcols)
     out = ['<div class="tbl"><table><thead><tr><th>Refs</th><th>Value</th><th>MPN</th><th>LCSC</th><th>Type</th>'
@@ -41,7 +41,7 @@ def bom_table():
 
 
 def cost_table():
-    rows = json.load(open(os.path.join(HERE, 'cost_model.json')))
+    rows = json.load(open(os.path.join(HERE, 'cost_model.json'), encoding='utf-8'))
     out = ['<div class="tbl"><table><thead><tr><th>Radios</th><th>JLC parts</th><th>JLC setup + fees + joints</th><th>PCB</th>'
            '<th>Shipping</th><th>Import duty (25% placeholder)</th><th>Hand parts + jar + battery</th><th>Per radio</th><th>Without battery</th><th>Order total</th></tr></thead><tbody>']
     for r in rows:
@@ -55,14 +55,14 @@ def cost_table():
 
 def drc():
     p = os.path.join(HERE, '..', 'kicad', 'build', 'drc-summary.json')
-    return json.load(open(p)) if os.path.exists(p) else {}
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
 
 
 def main():
-    t = open(os.path.join(HERE, 'plan_template.html')).read()
+    t = open(os.path.join(HERE, 'plan_template.html'), encoding='utf-8').read()
     d = drc()
     top = os.path.join(HERE, 'lipo-top-plan.html')
-    t = t.replace('{{TOPSIDE}}', open(top).read() if os.path.exists(top) else '')
+    t = t.replace('{{TOPSIDE}}', open(top, encoding='utf-8').read() if os.path.exists(top) else '')
     rep = {
         '{{BOM}}': bom_table(),
         '{{IMG_TOP}}': uri('board-top.png'), '{{IMG_BOT}}': uri('board-bottom.png'), '{{IMG_SCH}}': uri('schematic.png'),
@@ -71,7 +71,7 @@ def main():
     }
     for k, v in rep.items():
         t = t.replace(k, v)
-    open(os.path.join(HERE, 'jar-radio-plan.html'), 'w').write(t)
+    open(os.path.join(HERE, 'jar-radio-plan.html'), 'w', encoding='utf-8').write(t)
     print('plan written', len(t) // 1024, 'KB')
 
 

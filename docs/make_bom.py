@@ -1,4 +1,6 @@
-"""Builds docs/bom-plan.csv (the master parts spreadsheet) from the circuit
+"""OUT OF DATE: the table still has the first R2/R3 values. Order from kicad/jlcpcb/BOM.csv.
+
+Builds docs/bom-plan.csv (the master parts spreadsheet) from the circuit
 definition plus the price/sourcing table below. Prices: the user's LCSC quotes
 where given, otherwise estimates (flagged 'est')."""
 import csv, os, sys

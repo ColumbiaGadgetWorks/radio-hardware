@@ -1,11 +1,30 @@
+# KOPN jar radio, and The Public Radio it comes from
+
+**The current project is the KOPN 89.5 jar radio** by Columbia Gadget Works: an FM radio for one station in the lid of a mason jar. The board is in `kicad/`, the order files in `kicad/jlcpcb/`, and the plan, parts and costs in `docs/`. Start with [docs/HANDOFF.md](docs/HANDOFF.md).
+
+The rest of this page and the EAGLE folders are the original project, kept for reference.
+
 # PR_Public_Radio
 Created 2013.12.17
 by Spencer Wright |
 Updated by Spencer Wright 2015.01.21
 
 ## LICENSE
-In the interest of collaboration and good will, the files herein are offered for public use. Just don't be a jerk about it, etc., and do let us know if we've screwed something really big up:).
-The Public Radio is licensed under a Creative Commons Attribution 4.0 License. For more info, visit https://creativecommons.org/licenses/by/4.0/
+This repository holds two projects with different licenses:
+
+| What | License |
+|---|---|
+| The KOPN jar radio: `kicad/` and `docs/` (not `docs/datasheets/`, which belong to their manufacturers) | [CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt) |
+| The Public Radio, the original by Spencer Wright and Zach Dunham: everything else | Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/ |
+
+The jar radio is adapted from The Public Radio, so anyone who passes it on also has to credit Spencer Wright and Zach Dunham.
+
+The [LICENSE](LICENSE) file (GPL-2.0) came with the first commit in 2014. The authors' own statement below is newer and names Creative Commons. The file is kept because it is theirs; ask them if the difference matters to you.
+
+The authors' statement:
+
+> In the interest of collaboration and good will, the files herein are offered for public use. Just don't be a jerk about it, etc., and do let us know if we've screwed something really big up:).
+> The Public Radio is licensed under a Creative Commons Attribution 4.0 License. For more info, visit https://creativecommons.org/licenses/by/4.0/
 
 
 ## PROJECT DESCRIPTION
